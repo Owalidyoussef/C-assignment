@@ -1,10 +1,9 @@
-﻿string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
-
-foreach (string book in books)
+﻿static void PrintFirstBook(string[] books)
 {
-    if (book == "The Pragmatic Programmer")
+    if (books.Length == 0)
     {
-        continue;
+        return;
     }
-    Console.WriteLine(book);
+
+    Console.WriteLine(books[0]);
 }
